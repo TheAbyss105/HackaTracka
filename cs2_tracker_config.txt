@@ -1,0 +1,1 @@
+/games/steamapps/common/Counter-Strike Global Offensive/game/cs2.sh
